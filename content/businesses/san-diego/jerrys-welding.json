@@ -1,0 +1,60 @@
+{
+  "slug": "jerrys-welding",
+  "name": "Jerry's Welding & Machine",
+  "trade": "metal-worker",
+  "tradeLabel": "Ornamental & structural metalwork",
+  "schemaType": "HomeAndConstructionBusiness",
+  "tagline": "Ornamental and structural metalwork, made in San Diego since 1990.",
+  "founded": 1990,
+  "neighborhood": "Morena",
+  "address": {
+    "street": "5305 Grant St",
+    "city": "San Diego",
+    "state": "CA",
+    "zip": "92110"
+  },
+  "serviceAreas": [
+    "San Diego County",
+    "Morena"
+  ],
+  "services": [
+    "Custom gates",
+    "Railings and handrails",
+    "Cable railings",
+    "Privacy screens",
+    "Corten and decorative pieces",
+    "Structural fabrication",
+    "Powder coating"
+  ],
+  "license": {
+    "published": "CA Contractor License #721364",
+    "numbers": [
+      "721364"
+    ],
+    "classes": [],
+    "status": "unchecked",
+    "checked": null,
+    "expires": null,
+    "source": null
+  },
+  "phone": "(858) 565-4800",
+  "email": "info@jerryswelding.com",
+  "website": "https://www.jerryswelding.com",
+  "logo": "/logos/jerrys-welding.png",
+  "logoAlt": "Jerry's Welding & Machine logo",
+  "featured": false,
+  "about": [
+    "Jerry’s Welding & Machine is a Grant Street fabrication shop that has been building ornamental iron in Southern California since 1990 — gates, railings, fences, privacy screens and structural pieces.",
+    "Finishing is done in house, including powder coating and marine-grade coatings, which matters on a coast where bare steel starts to bloom within a season."
+  ],
+  "verification": {
+    "status": "public-record",
+    "checked": "2026-11-27",
+    "notes": [
+      "Business details, services and address taken from jerryswelding.com.",
+      "License #721364 as published on the company site; est. 1990 per its mark.",
+      "Assembled from public information; craftbuildcreate has not inspected this business’s work or insurance."
+    ]
+  },
+  "region": "central"
+}

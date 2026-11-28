@@ -1,0 +1,62 @@
+{
+  "slug": "mercury-builders",
+  "name": "Mercury Builders",
+  "trade": "remodeling",
+  "tradeLabel": "Design-build remodeling",
+  "schemaType": "GeneralContractor",
+  "tagline": "Design-build remodeling across the county, from kitchens to whole homes.",
+  "founded": 2022,
+  "neighborhood": "Carmel Valley",
+  "address": {
+    "street": "12636 High Bluff Dr, Suite 400",
+    "city": "San Diego",
+    "state": "CA",
+    "zip": "92130"
+  },
+  "serviceAreas": [
+    "San Diego County",
+    "Carmel Valley"
+  ],
+  "services": [
+    "Kitchen remodeling",
+    "Bathroom remodeling",
+    "Full-home design-build",
+    "ADUs",
+    "Landscape and backyard remodeling",
+    "Decks and patios"
+  ],
+  "license": {
+    "published": "CSLB B #1093000 · C-27 #1093000",
+    "numbers": [
+      "1093000"
+    ],
+    "classes": [
+      "B",
+      "C-27"
+    ],
+    "status": "unchecked",
+    "checked": null,
+    "expires": null,
+    "source": null
+  },
+  "phone": "(619) 452-9829",
+  "email": "info@mercurybuildersca.com",
+  "website": "https://www.mercurybuildersca.com",
+  "logo": "/logos/mercury-builders.png",
+  "logoAlt": "Mercury Builders logo",
+  "featured": true,
+  "about": [
+    "Mercury Builders is a design-build remodeling firm on High Bluff Drive, founded by Tal Sharf after years working for larger contractors. Kitchens, baths, full homes, ADUs and backyard work are planned, permitted and built under one contract.",
+    "The company holds both a B general building license and a C-27 landscaping license under the same number, which is why a Mercury project can run from the kitchen out to the patio without a second contractor."
+  ],
+  "verification": {
+    "status": "public-record",
+    "checked": "2026-11-27",
+    "notes": [
+      "Business details, services and address taken from mercurybuildersca.com.",
+      "Licenses B #1093000 and C-27 #1093000 as published on the company contact page.",
+      "Assembled from public information; craftbuildcreate has not inspected this business’s work or insurance."
+    ]
+  },
+  "region": "central"
+}

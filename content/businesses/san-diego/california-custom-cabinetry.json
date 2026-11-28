@@ -1,0 +1,46 @@
+{
+  "slug": "california-custom-cabinetry",
+  "name": "California Custom Cabinetry",
+  "trade": "cabinet-makers",
+  "tradeLabel": "Custom cabinets, built to order",
+  "schemaType": "HomeAndConstructionBusiness",
+  "tagline": "A factory-direct cabinet shop building to order in San Diego since 1986, with a two-week average lead time.",
+  "founded": 1986,
+  "neighborhood": "San Diego",
+  "region": "central",
+  "address": {
+    "city": "San Diego",
+    "state": "CA"
+  },
+  "serviceAreas": [
+    "San Diego County"
+  ],
+  "services": [
+    "Kitchen cabinets",
+    "Bathroom vanities",
+    "Closets",
+    "Home offices",
+    "Entertainment centers",
+    "Bars",
+    "Semi-custom and full-custom builds"
+  ],
+  "phone": "(858) 353-2842",
+  "website": "https://www.californiacustomcabinetry.com",
+  "logo": "/logos/california-custom-cabinetry.png",
+  "logoAlt": "California Custom Cabinetry logo",
+  "featured": false,
+  "about": [
+    "California Custom Cabinetry has been building locally since 1986 and describes itself as the factory rather than the showroom — which is the useful distinction in this trade. Nothing is ordered from a catalogue; the shop controls the cut, the assembly and the finish, and quotes an average two-week lead time instead of the six weeks typical of a dealer passing an order upstream.",
+    "The range runs from straightforward semi-custom through full custom work for kitchens, baths, closets, offices, bars and entertainment centres, which suits older San Diego houses where almost nothing is a standard size.",
+    "It publishes a phone number but no street address or CSLB number. That is worth noting rather than glossing: ask to see the shop, and ask for the licence number before any deposit."
+  ],
+  "verification": {
+    "status": "public-record",
+    "checked": "2026-11-28",
+    "notes": [
+      "Business details, services, founding year and phone taken from californiacustomcabinetry.com.",
+      "No CSLB licence number is published on the site, so none is shown on this listing.",
+      "No street address is published either; the listing states the city only rather than guessing a shop location."
+    ]
+  }
+}

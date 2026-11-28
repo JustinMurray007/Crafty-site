@@ -1,0 +1,44 @@
+{
+  "slug": "jp-walters-design",
+  "name": "J.P. Walters Design Associates",
+  "trade": "interior-design",
+  "tradeLabel": "Interiors & furniture",
+  "schemaType": "ProfessionalService",
+  "tagline": "Residential interiors and custom furniture from a Park Boulevard studio.",
+  "neighborhood": "North Park",
+  "address": {
+    "street": "4421 Park Blvd, Suite 201",
+    "city": "San Diego",
+    "state": "CA",
+    "zip": "92116"
+  },
+  "serviceAreas": [
+    "San Diego County",
+    "North Park"
+  ],
+  "services": [
+    "Interior design",
+    "Whole-house design",
+    "Kitchen and bath design",
+    "Custom furniture"
+  ],
+  "phone": "619-692-9655",
+  "email": "info@jpwaltersdesign.com",
+  "website": "https://www.jpwaltersdesign.com",
+  "logo": "/logos/jp-walters-design.png",
+  "logoAlt": "J.P. Walters Design logo",
+  "featured": false,
+  "about": [
+    "J.P. Walters Design Associates is an interior design practice on Park Boulevard with a portfolio spanning living and dining rooms, kitchens, baths, bedrooms and whole houses.",
+    "Alongside interior work, the studio designs its own furniture line — useful when a room needs a piece that does not exist yet."
+  ],
+  "verification": {
+    "status": "public-record",
+    "checked": "2026-11-27",
+    "notes": [
+      "Business details, services and address taken from jpwaltersdesign.com.",
+      "Assembled from public information; craftbuildcreate has not inspected this business’s work or insurance."
+    ]
+  },
+  "region": "central"
+}

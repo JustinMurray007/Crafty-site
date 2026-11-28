@@ -1,0 +1,49 @@
+{
+  "slug": "laura-abrams-design",
+  "name": "Laura Abrams Design",
+  "trade": "interior-design",
+  "tradeLabel": "Residential interior design",
+  "schemaType": "ProfessionalService",
+  "tagline": "Full-service residential interiors for La Jolla, Del Mar and Rancho Santa Fe.",
+  "neighborhood": "Carmel Valley",
+  "address": {
+    "street": "3525 Del Mar Heights Rd, Suite 1052",
+    "city": "San Diego",
+    "state": "CA",
+    "zip": "92130"
+  },
+  "serviceAreas": [
+    "San Diego County",
+    "La Jolla",
+    "Del Mar",
+    "Rancho Santa Fe",
+    "Encinitas",
+    "Carmel Valley"
+  ],
+  "services": [
+    "Full-service interior design",
+    "Remodel design",
+    "Furnishings and finishes",
+    "Space planning",
+    "Builder coordination"
+  ],
+  "phone": "(858) 215-4535",
+  "email": "hello@lauraabramsdesign.com",
+  "website": "https://lauraabramsdesign.com",
+  "logo": "/logos/laura-abrams-design.png",
+  "logoAlt": "Laura Abrams Design logo",
+  "featured": false,
+  "about": [
+    "Laura Abrams Design is a full-service residential studio led by its founder, taking on whole-house interiors and remodels in La Jolla, Del Mar, Rancho Santa Fe, Encinitas and Cardiff.",
+    "The practice is built around advocating for the client through the build, with drawings and specifications detailed enough to survive contact with a general contractor."
+  ],
+  "verification": {
+    "status": "public-record",
+    "checked": "2026-11-27",
+    "notes": [
+      "Business details, services and address taken from lauraabramsdesign.com.",
+      "Assembled from public information; craftbuildcreate has not inspected this business’s work or insurance."
+    ]
+  },
+  "region": "central"
+}

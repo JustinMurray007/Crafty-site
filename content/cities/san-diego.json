@@ -1,0 +1,106 @@
+{
+  "slug": "san-diego",
+  "name": "San Diego",
+  "state": "CA",
+  "county": "San Diego County",
+  "tagline": "A coastal city built one careful addition at a time.",
+  "hero": {
+    "eyebrow": "City guide 01",
+    "headline": "San Diego builds close to the water.",
+    "dek": "Cabinet makers, roofers, metalworkers, glass studios and remodelers whose work holds up to salt air, clay soil and a hundred years of add-ons — plus the stories behind the jobs.",
+    "image": "/images/san-diego.jpg",
+    "imageAlt": "A 1920s Spanish-colonial bungalow in San Diego with fresh cream stucco and a new clay tile roof, photographed in early morning coastal light.",
+    "imageCaption": "Point Loma, 1926 bungalow. New stucco, salvaged clay tile, original arches kept."
+  },
+  "intro": [
+    "Most of San Diego’s housing stock is older than the people fixing it. The bungalows on the flats were framed with old-growth Douglas fir and finished with stucco that was never meant to be waterproof on its own — it was meant to shed, and to be repaired every few decades.",
+    "That history sets the terms for every good project here. You are rarely building fresh. You are negotiating with a house that has already survived a kitchen, a sunroom and a bad patio, and deciding which of those additions deserve to stay.",
+    "Every business in this guide is listed from its own published details: license number where the company publishes one, address, phone and services. Nothing here is paid placement, and every listing carries the date it was built."
+  ],
+  "trades": [
+    {
+      "slug": "cabinet-makers",
+      "name": "Cabinet makers",
+      "blurb": "Shop-built kitchens, built-ins and millwork from San Diego cabinet shops.",
+      "status": "active"
+    },
+    {
+      "slug": "roofing",
+      "name": "Roofing",
+      "blurb": "Tile, membrane and flashing work rated for marine air, June gloom and the occasional atmospheric river.",
+      "status": "active"
+    },
+    {
+      "slug": "interior-design",
+      "name": "Interior design",
+      "blurb": "Full-service residential interiors, from space planning to the last light fixture.",
+      "status": "active"
+    },
+    {
+      "slug": "metal-worker",
+      "name": "Metal worker",
+      "blurb": "Architectural metal, ornamental iron, gates and railings, fabricated locally.",
+      "status": "active"
+    },
+    {
+      "slug": "glass-maker",
+      "name": "Glass maker",
+      "blurb": "Stained, fused and leaded glass — restoration, commissions and studio work.",
+      "status": "active"
+    },
+    {
+      "slug": "outdoor-remodeling",
+      "name": "Outdoor remodeling",
+      "blurb": "Patios, pergolas, decks and whole-yard rebuilds built for coastal sun and clay soil.",
+      "status": "active"
+    },
+    {
+      "slug": "remodeling",
+      "name": "Remodeling",
+      "blurb": "Whole-home and room-by-room renovation in houses that were never square to begin with.",
+      "status": "active"
+    }
+  ],
+  "regions": [
+    {
+      "slug": "central",
+      "name": "Central & the city",
+      "blurb": "Shops with an address inside the city of San Diego, from Barrio Logan to Mira Mesa."
+    },
+    {
+      "slug": "north",
+      "name": "North County",
+      "blurb": "Oceanside, Carlsbad, Encinitas, Del Mar and the coast road north."
+    },
+    {
+      "slug": "east",
+      "name": "East County",
+      "blurb": "La Mesa, El Cajon, Santee, Lakeside and Lemon Grove, where the marine layer runs out."
+    },
+    {
+      "slug": "south",
+      "name": "South Bay",
+      "blurb": "National City, Chula Vista and Imperial Beach, down to the border."
+    }
+  ],
+  "neighborhoods": [
+    "Point Loma",
+    "Ocean Beach",
+    "Mission Hills",
+    "North Park",
+    "South Park",
+    "Normal Heights",
+    "Coronado",
+    "La Jolla",
+    "Barrio Logan",
+    "City Heights",
+    "Clairemont",
+    "Kearny Mesa",
+    "Miramar",
+    "Rolando",
+    "North County",
+    "East County",
+    "South Bay"
+  ],
+  "updated": "2026-11-27"
+}

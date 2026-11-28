@@ -1,0 +1,60 @@
+{
+  "slug": "jbn-woodcraft",
+  "name": "JBN Woodcraft",
+  "trade": "cabinet-makers",
+  "tradeLabel": "Architectural millwork & fine furniture",
+  "schemaType": "HomeAndConstructionBusiness",
+  "tagline": "Architectural millwork, custom woodwork and heirloom furniture from an Oceanside shop, in the trade since 2007.",
+  "founded": 2007,
+  "neighborhood": "Oceanside",
+  "region": "north",
+  "address": {
+    "city": "Oceanside",
+    "state": "CA"
+  },
+  "serviceAreas": [
+    "San Diego County",
+    "North County",
+    "Southern Riverside County"
+  ],
+  "services": [
+    "Architectural millwork",
+    "Custom woodwork",
+    "Fine furniture",
+    "Coffered ceilings & beams",
+    "Wainscot & paneling",
+    "Design collaborations"
+  ],
+  "license": {
+    "published": "CA C-6 Licensed – #894543",
+    "numbers": [
+      "894543"
+    ],
+    "classes": [
+      "C-6"
+    ],
+    "status": "unchecked",
+    "checked": null,
+    "expires": null,
+    "source": null
+  },
+  "email": "jbnwcd@gmail.com",
+  "website": "https://www.jbnwoodcraftanddesign.com",
+  "logoAlt": "JBN Woodcraft monogram",
+  "featured": false,
+  "about": [
+    "Jabian Nimmo runs JBN out of Oceanside, building the detail work that decides how a room reads: crown, archways, curved millwork, cased openings, wainscot, coffered ceilings, faux beams and mantles. Four Houzz awards and a 4.9 rating are the kind of signal that comes from designers recommending a shop to each other.",
+    "The path here is unusually specific — three years of furniture school, a four-year apprenticeship, then years in established shops before opening his own. Fine furniture is still part of the work, which is a different discipline from cabinetry and a decent indicator that joinery is being cut rather than stapled.",
+    "The shop covers San Diego County up to Temecula and southern Riverside. It publishes an email rather than a phone number, so start there."
+  ],
+  "verification": {
+    "status": "public-record",
+    "checked": "2026-11-28",
+    "notes": [
+      "Business details, services, founding year and base city taken from jbnwoodcraftanddesign.com.",
+      "C-6 licence #894543 published on the company's own site.",
+      "No phone number is published on the site; the listing carries the email instead of inventing one.",
+      "The only logo file published is 84px wide, too small to show at card size, so the listing uses a monogram."
+    ]
+  }
+}

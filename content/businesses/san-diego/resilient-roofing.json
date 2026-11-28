@@ -1,0 +1,61 @@
+{
+  "slug": "resilient-roofing",
+  "name": "Resilient Roofing",
+  "trade": "roofing",
+  "tradeLabel": "Roof repair, replacement & emergency roofing",
+  "schemaType": "RoofingContractor",
+  "tagline": "Family-owned roof repair and replacement since 1967, with crews on call around the clock when a storm gets in.",
+  "founded": 1967,
+  "neighborhood": "Miramar",
+  "region": "central",
+  "address": {
+    "street": "7950 Dunbrook Rd",
+    "city": "San Diego",
+    "state": "CA",
+    "zip": "92126"
+  },
+  "serviceAreas": [
+    "San Diego County",
+    "Mira Mesa",
+    "Miramar"
+  ],
+  "services": [
+    "Roof replacement",
+    "Roof repair",
+    "Emergency roofing",
+    "Gutter installation",
+    "Commercial roofing",
+    "HOA roofing",
+    "Ember-resistant vents"
+  ],
+  "license": {
+    "published": "CSLB #247618",
+    "numbers": [
+      "247618"
+    ],
+    "classes": [],
+    "status": "unchecked",
+    "checked": null,
+    "expires": null,
+    "source": null
+  },
+  "phone": "(619) 501-2138",
+  "website": "https://www.resilientroofing.com",
+  "logo": "/logos/resilient-roofing.png",
+  "logoAlt": "Resilient Roofing logo",
+  "featured": false,
+  "about": [
+    "Resilient Roofing has been working on San Diego roofs since 1967 and is still family-run, which for a roofing company is roughly three generations of marine layer, Santa Ana wind and the occasional week of rain that finds every bad flashing detail at once.",
+    "The shop does full tear-offs and replacements, repairs, gutters, commercial and HOA work, and runs emergency call-outs. It backs the work with a written leak-free guarantee and publishes its CSLB number on the homepage rather than burying it in a footer.",
+    "Worth knowing before you call: a leak-free guarantee is only as good as the company still being there to honour it, so ask how long the current ownership has held the licence and who actually performs the warranty work."
+  ],
+  "verification": {
+    "status": "public-record",
+    "checked": "2026-11-28",
+    "notes": [
+      "Business details, services, founding year and address taken from resilientroofing.com.",
+      "CSLB #247618 published on the company's own homepage; the class is not stated there, so none is shown here.",
+      "Licence status has not been confirmed with the CSLB record — see the licence note on this listing."
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "complete-builders",
+  "name": "Complete Builders Inc",
+  "trade": "outdoor-remodeling",
+  "tradeLabel": "Decks, patios & rooftop terraces",
+  "schemaType": "GeneralContractor",
+  "tagline": "Decks, covered patios, pergolas and rooftop terraces, built by their own crew.",
+  "neighborhood": "Morena",
+  "address": {
+    "street": "2790 Kurtz St, STE 2",
+    "city": "San Diego",
+    "state": "CA",
+    "zip": "92110"
+  },
+  "serviceAreas": [
+    "San Diego County",
+    "Morena"
+  ],
+  "services": [
+    "Decks",
+    "Covered patios",
+    "Pergolas",
+    "Balconies",
+    "Rooftop decks",
+    "Railings and stair systems"
+  ],
+  "license": {
+    "published": "CA Lic. #722402",
+    "numbers": [
+      "722402"
+    ],
+    "classes": [],
+    "status": "unchecked",
+    "checked": null,
+    "expires": null,
+    "source": null
+  },
+  "phone": "(619) 295-3123",
+  "email": "completebuildersinc@gmail.com",
+  "website": "https://www.completebuildersinc.com",
+  "logo": "/logos/complete-builders.png",
+  "logoAlt": "Complete Builders Inc logo",
+  "featured": false,
+  "about": [
+    "Complete Builders Inc works on Kurtz Street and builds the outdoor structures that carry a house’s living space outside — decks, covered patios, pergolas, balconies and rooftop terraces.",
+    "Design, structural work, framing, decking, railings and finish are handled by its own crew, which is unusual once a project climbs onto a roof."
+  ],
+  "verification": {
+    "status": "public-record",
+    "checked": "2026-11-27",
+    "notes": [
+      "Business details, services and address taken from completebuildersinc.com.",
+      "License #722402 as published in the company site title and footer.",
+      "Assembled from public information; craftbuildcreate has not inspected this business’s work or insurance."
+    ]
+  },
+  "region": "central"
+}

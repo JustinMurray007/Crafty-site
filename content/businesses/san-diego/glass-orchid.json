@@ -1,0 +1,47 @@
+{
+  "slug": "glass-orchid",
+  "name": "Glass Orchid",
+  "trade": "glass-maker",
+  "tradeLabel": "Stained & fused glass",
+  "schemaType": "HomeAndConstructionBusiness",
+  "tagline": "Stained and fused glass design, plus supplies and classes, since 1987.",
+  "founded": 1987,
+  "neighborhood": "Rolando",
+  "address": {
+    "street": "6521 University Ave",
+    "city": "San Diego",
+    "state": "CA",
+    "zip": "92115"
+  },
+  "serviceAreas": [
+    "San Diego County",
+    "Rolando"
+  ],
+  "services": [
+    "Custom stained glass",
+    "Fused glass",
+    "Restoration",
+    "Art glass supplies",
+    "Classes and studio time",
+    "Space dividers and panels"
+  ],
+  "phone": "(619) 280-6123",
+  "email": "robbieglassorchid@gmail.com",
+  "website": "https://glassorchid.com",
+  "logo": "/logos/glass-orchid.png",
+  "logoAlt": "Glass Orchid logo",
+  "featured": true,
+  "about": [
+    "Glass Orchid has served San Diego’s art glass community from University Avenue since 1987 — designing and building stained glass windows, panels, dividers and garden pieces, and repairing older work.",
+    "The studio also runs a supply shop and classes, so the people building your window are the same ones teaching the craft on Saturdays."
+  ],
+  "verification": {
+    "status": "public-record",
+    "checked": "2026-11-27",
+    "notes": [
+      "Business details, address and founding year taken from glassorchid.com.",
+      "Assembled from public information; craftbuildcreate has not inspected this business’s work or insurance."
+    ]
+  },
+  "region": "central"
+}

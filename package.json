@@ -1,0 +1,26 @@
+{
+  "name": "craftbuildcreate",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A field guide to the people who build San Diego — a static startup directory and editorial blog.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "preview": "npx --yes serve out -l 3000",
+    "typecheck": "tsc --noEmit",
+    "licenses": "node scripts/licenses.mjs"
+  },
+  "dependencies": {
+    "@mdx-js/mdx": "^3.1.0",
+    "gray-matter": "^4.0.3",
+    "next": "^15.5.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "nova-remodeling",
+  "name": "Nova Remodeling",
+  "trade": "outdoor-remodeling",
+  "tradeLabel": "Outdoor design-build",
+  "schemaType": "HomeAndConstructionBusiness",
+  "tagline": "Design-build outdoor remodeling, from retaining walls to whole backyards.",
+  "neighborhood": "Miramar",
+  "address": {
+    "street": "6920 Miramar Rd, Suite 220",
+    "city": "San Diego",
+    "state": "CA",
+    "zip": "92121"
+  },
+  "serviceAreas": [
+    "San Diego County",
+    "Miramar"
+  ],
+  "services": [
+    "Landscape remodel",
+    "Hardscape and pavers",
+    "Retaining walls",
+    "Pergolas and patio covers",
+    "Decks and patios",
+    "Outdoor kitchens"
+  ],
+  "license": {
+    "published": "CSLB C-27 #1151605",
+    "numbers": [
+      "1151605"
+    ],
+    "classes": [
+      "C-27"
+    ],
+    "status": "unchecked",
+    "checked": null,
+    "expires": null,
+    "source": null
+  },
+  "phone": "(858) 868-5522",
+  "email": "info@novaremodelingsd.com",
+  "website": "https://novaremodelingsd.com",
+  "logo": "/logos/nova-remodeling.png",
+  "logoAlt": "Nova Remodeling logo",
+  "featured": true,
+  "about": [
+    "Nova Remodeling is a boutique design-build company focused on outdoor work, planning the front, side and back yards as one project rather than three separate jobs.",
+    "The firm works from Oceanside down to San Ysidro, covering engineered retaining walls, hardscape, pergolas, decks, lighting and drainage under a single contract."
+  ],
+  "verification": {
+    "status": "public-record",
+    "checked": "2026-11-27",
+    "notes": [
+      "Business details, services and address taken from novaremodelingsd.com.",
+      "C-27 license #1151605 as published on the company site.",
+      "Assembled from public information; craftbuildcreate has not inspected this business’s work or insurance."
+    ]
+  },
+  "region": "central"
+}

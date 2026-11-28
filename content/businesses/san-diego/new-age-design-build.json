@@ -1,0 +1,61 @@
+{
+  "slug": "new-age-design-build",
+  "name": "New Age Design and Build",
+  "trade": "outdoor-remodeling",
+  "tradeLabel": "Outdoor living & ADUs",
+  "schemaType": "GeneralContractor",
+  "tagline": "Outdoor living, ADUs and full-home remodels with one crew from start to finish.",
+  "neighborhood": "Pacific Beach",
+  "address": {
+    "street": "4501 Mission Bay Dr, #2B",
+    "city": "San Diego",
+    "state": "CA",
+    "zip": "92109"
+  },
+  "serviceAreas": [
+    "San Diego County",
+    "Pacific Beach"
+  ],
+  "services": [
+    "Outdoor remodeling",
+    "Outdoor kitchens",
+    "Artificial turf",
+    "Retaining walls",
+    "Pavers and patios",
+    "ADUs",
+    "Room additions"
+  ],
+  "license": {
+    "published": "CSLB B #1117768",
+    "numbers": [
+      "1117768"
+    ],
+    "classes": [
+      "B"
+    ],
+    "status": "unchecked",
+    "checked": null,
+    "expires": null,
+    "source": null
+  },
+  "phone": "(619) 549-7759",
+  "email": "info@newagedesignandbuild.com",
+  "website": "https://newagedesignandbuild.com",
+  "logo": "/logos/new-age-design-build.png",
+  "logoAlt": "New Age Design and Build logo",
+  "featured": false,
+  "about": [
+    "New Age Design and Build is a design-build team on Mission Bay Drive covering outdoor living, ADUs, room additions and full-home remodels.",
+    "One crew carries a project from concept through completion, which is the main argument for hiring a builder that also does the interiors."
+  ],
+  "verification": {
+    "status": "public-record",
+    "checked": "2026-11-27",
+    "notes": [
+      "Business details, services and address taken from newagedesignandbuild.com.",
+      "License B #1117768 as published on the company site.",
+      "Assembled from public information; craftbuildcreate has not inspected this business’s work or insurance."
+    ]
+  },
+  "region": "central"
+}

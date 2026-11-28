@@ -1,0 +1,66 @@
+{
+  "slug": "tag-roofing",
+  "name": "TAG Roofing & Solar",
+  "trade": "roofing",
+  "tradeLabel": "Roofing, solar & general contracting",
+  "schemaType": "RoofingContractor",
+  "tagline": "Roofing, solar and battery work coordinated under one contract since 1988, so the roof warranty outlives the panels.",
+  "founded": 1988,
+  "neighborhood": "Mission Gorge",
+  "region": "central",
+  "address": {
+    "street": "7328 Mission Gorge Rd",
+    "city": "San Diego",
+    "state": "CA",
+    "zip": "92120"
+  },
+  "serviceAreas": [
+    "San Diego County",
+    "Southwest Riverside County"
+  ],
+  "services": [
+    "Residential roofing",
+    "Commercial roofing",
+    "Roof replacement",
+    "Leak detection",
+    "Silicone roof coating",
+    "Solar installation",
+    "Battery storage",
+    "ADU construction",
+    "Outdoor living"
+  ],
+  "license": {
+    "published": "CSLB B #557970 · C-39 #1138765",
+    "numbers": [
+      "557970",
+      "1138765"
+    ],
+    "classes": [
+      "B",
+      "C-39"
+    ],
+    "status": "unchecked",
+    "checked": null,
+    "expires": null,
+    "source": null
+  },
+  "phone": "(619) 287-3927",
+  "website": "https://www.tagroofing.com",
+  "logo": "/logos/tag-roofing.png",
+  "logoAlt": "TAG Roofing & Solar logo",
+  "featured": false,
+  "about": [
+    "TAG has been working out of Mission Gorge since 1988 and holds two licences — a B general building licence and a C-39 roofing licence — which is unusually complete for a company that also installs solar. It means the roof, the array and the tie-in to the house can sit under one contract instead of two contractors pointing at each other.",
+    "That matters in practice. When panels go on a roof and the flashing fails two winters later, the useful question is who owns the penetration. A single licensed contractor for both is the cleanest answer available.",
+    "Alongside roofing and solar it does silicone coating and restoration, battery storage, and general building work including ADUs and outdoor living."
+  ],
+  "verification": {
+    "status": "public-record",
+    "checked": "2026-11-28",
+    "notes": [
+      "Business details, services, founding year and address taken from tagroofing.com.",
+      "Both licence numbers and classes are reproduced as the company publishes them: B #557970 and C-39 #1138765.",
+      "Neither licence has been confirmed with the CSLB record — see the licence note on this listing."
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "fruktov-interiors",
+  "name": "Fruktov Interiors",
+  "trade": "interior-design",
+  "tradeLabel": "Boutique residential interiors",
+  "schemaType": "ProfessionalService",
+  "tagline": "Boutique residential interiors with a European eye, based in La Jolla.",
+  "neighborhood": "La Jolla",
+  "address": {
+    "street": "7514 Girard Ave, Suite 1 #225",
+    "city": "La Jolla",
+    "state": "CA",
+    "zip": "92037"
+  },
+  "serviceAreas": [
+    "San Diego County",
+    "La Jolla"
+  ],
+  "services": [
+    "Full-service interior design",
+    "New construction interiors",
+    "Renovation design",
+    "Furniture and material selection"
+  ],
+  "phone": "(619) 800-0419",
+  "email": "info@fruktovinteriors.com",
+  "website": "https://fruktovinteriors.com",
+  "logo": "/logos/fruktov-interiors.svg",
+  "logoAlt": "Fruktov Interiors logo",
+  "featured": false,
+  "about": [
+    "Fruktov Interiors is a boutique residential studio led by Anton and Marina Fruktov, working on coastal and ocean-adjacent homes, new construction and major renovations.",
+    "The practice describes an approach shaped by proportion and light rather than a house style, and takes work across San Diego, Newport Beach and Los Angeles."
+  ],
+  "verification": {
+    "status": "public-record",
+    "checked": "2026-11-27",
+    "notes": [
+      "Business details, services and address taken from fruktovinteriors.com.",
+      "Assembled from public information; craftbuildcreate has not inspected this business’s work or insurance."
+    ]
+  },
+  "region": "central"
+}

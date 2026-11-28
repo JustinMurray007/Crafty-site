@@ -1,0 +1,60 @@
+{
+  "slug": "luxe-carpentry",
+  "name": "Luxe Carpentry Group",
+  "trade": "cabinet-makers",
+  "tradeLabel": "Custom cabinetry & architectural millwork",
+  "schemaType": "HomeAndConstructionBusiness",
+  "tagline": "A cabinet shop that builds from sheet stock, not a catalogue — kitchens, built-ins and millwork measured, drawn and finished in house.",
+  "founded": 2021,
+  "neighborhood": "San Diego",
+  "region": "central",
+  "address": {
+    "city": "San Diego",
+    "state": "CA"
+  },
+  "serviceAreas": [
+    "San Diego County"
+  ],
+  "services": [
+    "Full-custom kitchens",
+    "Bath & vanity",
+    "Built-ins & libraries",
+    "Closets & mudrooms",
+    "Architectural millwork",
+    "Shop drawings (AutoCAD)",
+    "Trade pricing for builders and designers"
+  ],
+  "license": {
+    "published": "CA Lic. #1152314 · C-6",
+    "numbers": [
+      "1152314"
+    ],
+    "classes": [
+      "C-6"
+    ],
+    "status": "unchecked",
+    "checked": null,
+    "expires": null,
+    "source": null
+  },
+  "phone": "(619) 210-3606",
+  "email": "luxecarpentrygroup@gmail.com",
+  "website": "https://luxecarpentrygroup.com",
+  "logo": "/logos/luxe-carpentry.png",
+  "logoAlt": "Luxe Carpentry Group logo",
+  "featured": false,
+  "about": [
+    "Luxe is a young shop — five years in, by its own count — and it leads with the specification rather than the gallery, which is the right order for cabinetry. C-6 is the licence class that actually covers cabinet and millwork fabrication, and the company names it explicitly.",
+    "The build details it publishes are the ones that decide whether a kitchen survives: full three-quarter-inch plywood boxes rather than particleboard, Blum hardware, a 2K waterborne polyurethane finish, and drawings issued in AutoCAD before anything is cut. None of that is exotic; it is simply the difference between cabinetry and boxed units.",
+    "It works three ways — direct with homeowners, as a cabinet subcontractor for builders, and through a trade programme for designers — and visits are by appointment at the shop."
+  ],
+  "verification": {
+    "status": "public-record",
+    "checked": "2026-11-28",
+    "notes": [
+      "Business details, services, hours, phone and address city taken from luxecarpentrygroup.com.",
+      "C-6 licence #1152314 published with its classification on the company's contact page.",
+      "Licence status has not been confirmed with the CSLB record — see the licence note on this listing."
+    ]
+  }
+}

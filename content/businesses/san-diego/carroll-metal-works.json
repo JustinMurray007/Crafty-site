@@ -1,0 +1,46 @@
+{
+  "slug": "carroll-metal-works",
+  "name": "Carroll Metal Works",
+  "trade": "metal-worker",
+  "tradeLabel": "Structural steel fabrication",
+  "schemaType": "HomeAndConstructionBusiness",
+  "tagline": "Structural steel and spiral stairs, family-owned in National City since 1984.",
+  "founded": 1984,
+  "neighborhood": "National City",
+  "address": {
+    "street": "740 W 16th St",
+    "city": "National City",
+    "state": "CA"
+  },
+  "serviceAreas": [
+    "San Diego County",
+    "National City"
+  ],
+  "services": [
+    "Custom spiral staircases",
+    "Structural steel fabrication",
+    "Stainless steel work",
+    "Railings",
+    "Architectural metals"
+  ],
+  "phone": "(619) 477-9125",
+  "email": "general@cmwsteel.com",
+  "website": "https://www.carrollmetalworks.com",
+  "logo": "/logos/carroll-metal-works.png",
+  "logoAlt": "Carroll Metal Works logo",
+  "featured": false,
+  "about": [
+    "Carroll Metal Works has fabricated steel in National City since 1984, working on spiral staircases, structural steel, stainless and miscellaneous architectural metals.",
+    "The shop runs both commercial and residential work out of West 16th Street, and still answers a direct shop email rather than routing everything through a sales desk."
+  ],
+  "verification": {
+    "status": "public-record",
+    "checked": "2026-11-27",
+    "notes": [
+      "Business details, services and address taken from carrollmetalworks.com.",
+      "Established 1984 as stated on the company site.",
+      "Assembled from public information; craftbuildcreate has not inspected this business’s work or insurance."
+    ]
+  },
+  "region": "south"
+}

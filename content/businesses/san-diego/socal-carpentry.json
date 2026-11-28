@@ -1,0 +1,58 @@
+{
+  "slug": "socal-carpentry",
+  "name": "SoCal Carpentry",
+  "trade": "cabinet-makers",
+  "tradeLabel": "Fine cabinets & finish carpentry",
+  "schemaType": "HomeAndConstructionBusiness",
+  "tagline": "Fine cabinets and finish carpentry, built in Bay Park and installed across the county.",
+  "neighborhood": "Bay Park",
+  "address": {
+    "street": "1202 Knoxville St",
+    "city": "San Diego",
+    "state": "CA",
+    "zip": "92110"
+  },
+  "serviceAreas": [
+    "San Diego County",
+    "Bay Park"
+  ],
+  "services": [
+    "Custom cabinets",
+    "Built-ins and bookcases",
+    "Custom closets",
+    "Window seats",
+    "Entertainment centers",
+    "Finish carpentry"
+  ],
+  "license": {
+    "published": "CSLB #1009899",
+    "numbers": [
+      "1009899"
+    ],
+    "classes": [],
+    "status": "unchecked",
+    "checked": null,
+    "expires": null,
+    "source": null
+  },
+  "phone": "(858) 945-8640",
+  "email": "barry@socalcarpentry.com",
+  "website": "https://socalcarpentry.com",
+  "logo": "/logos/socal-carpentry.png",
+  "logoAlt": "SoCal Carpentry logo",
+  "featured": false,
+  "about": [
+    "A locally owned fine carpentry shop working from Knoxville Street, SoCal Carpentry builds high-end cabinetry and millwork for houses and businesses from Pacific Beach out to Alpine.",
+    "The work runs to built-in cabinets, closets, shelving, window seats, bookcases and entertainment centres, plus the finish carpentry that ties a room together after the cabinet boxes are set."
+  ],
+  "verification": {
+    "status": "public-record",
+    "checked": "2026-11-27",
+    "notes": [
+      "Business details, services and address taken from socalcarpentry.com.",
+      "License #1009899 as published on the company site.",
+      "Assembled from public information; craftbuildcreate has not inspected this business’s work or insurance."
+    ]
+  },
+  "region": "central"
+}

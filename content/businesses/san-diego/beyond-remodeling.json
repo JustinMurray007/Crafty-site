@@ -1,0 +1,62 @@
+{
+  "slug": "beyond-remodeling",
+  "name": "Beyond Remodeling",
+  "trade": "remodeling",
+  "tradeLabel": "Interior & outdoor remodeling",
+  "schemaType": "GeneralContractor",
+  "tagline": "Interior and outdoor remodeling for San Diego homes, from kitchens to pergolas.",
+  "neighborhood": "Kearny Mesa",
+  "address": {
+    "street": "5256 Kearny Villa Way",
+    "city": "San Diego",
+    "state": "CA",
+    "zip": "92123"
+  },
+  "serviceAreas": [
+    "San Diego County",
+    "Kearny Mesa"
+  ],
+  "services": [
+    "Kitchen remodeling",
+    "Bathroom renovation",
+    "ADUs",
+    "Hardscape and concrete",
+    "Landscape design",
+    "Custom patios",
+    "Decks and pergolas",
+    "Retaining walls"
+  ],
+  "license": {
+    "published": "CSLB B #1101783",
+    "numbers": [
+      "1101783"
+    ],
+    "classes": [
+      "B"
+    ],
+    "status": "unchecked",
+    "checked": null,
+    "expires": null,
+    "source": null
+  },
+  "phone": "(619) 914-0009",
+  "email": "info@beyondremodelingsd.com",
+  "website": "https://www.beyondremodelingsd.com",
+  "logo": "/logos/beyond-remodeling.webp",
+  "logoAlt": "Beyond Remodeling logo",
+  "featured": false,
+  "about": [
+    "Beyond Remodeling works both sides of the wall — kitchens, baths and full-home renovation inside, and patios, pergolas, retaining walls and landscape outside.",
+    "The company runs designers, project managers and its own installers from Kearny Villa Way, and publishes its license number alongside the phrase licensed and insured rather than leaving it implicit."
+  ],
+  "verification": {
+    "status": "public-record",
+    "checked": "2026-11-27",
+    "notes": [
+      "Business details, services and address taken from beyondremodelingsd.com.",
+      "License #1101783 as published on the company site.",
+      "Assembled from public information; craftbuildcreate has not inspected this business’s work or insurance."
+    ]
+  },
+  "region": "central"
+}

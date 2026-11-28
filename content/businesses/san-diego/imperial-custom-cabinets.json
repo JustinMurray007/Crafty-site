@@ -1,0 +1,46 @@
+{
+  "slug": "imperial-custom-cabinets",
+  "name": "Imperial Custom Cabinets",
+  "trade": "cabinet-makers",
+  "tradeLabel": "Kitchen & bath cabinetry",
+  "schemaType": "HomeAndConstructionBusiness",
+  "tagline": "Kitchen, bath and wall-unit cabinetry made in Lemon Grove since 1971.",
+  "founded": 1971,
+  "neighborhood": "Lemon Grove",
+  "address": {
+    "street": "8093 Lemon Grove Way",
+    "city": "Lemon Grove",
+    "state": "CA",
+    "zip": "91945"
+  },
+  "serviceAreas": [
+    "San Diego County",
+    "Lemon Grove"
+  ],
+  "services": [
+    "Kitchen cabinets",
+    "Bathroom cabinetry",
+    "Linen cabinets",
+    "Wall units",
+    "Custom sizing and finishes"
+  ],
+  "phone": "(619) 461.4093",
+  "website": "https://imperialcustomcabinets.com",
+  "logo": "/logos/imperial-custom-cabinets.webp",
+  "logoAlt": "Imperial Custom Cabinets logo",
+  "featured": false,
+  "about": [
+    "Imperial Custom Cabinets has been building kitchen, bathroom, linen and wall-unit cabinetry for San Diego County since 1971, with custom sizing intended to use the space a stock cabinet wastes.",
+    "The shop says its kitchens have appeared in San Diego Home and Garden and on the Tour D’Elegance, and sells factory-direct from its Lemon Grove showroom."
+  ],
+  "verification": {
+    "status": "public-record",
+    "checked": "2026-11-27",
+    "notes": [
+      "Business details and address taken from imperialcustomcabinets.com.",
+      "Founding year 1971 as stated on the company site.",
+      "Assembled from public information; craftbuildcreate has not inspected this business’s work or insurance."
+    ]
+  },
+  "region": "east"
+}

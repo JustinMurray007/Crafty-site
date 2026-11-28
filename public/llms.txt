@@ -1,0 +1,35 @@
+# craftbuildcreate
+
+> An independent directory of cabinet makers, roofers, interior designers, metalworkers,
+> glass studios and remodelers in San Diego, California. Every listing is compiled from the
+> business's own published details and carries the date it was assembled. There are no paid
+> placements, no sponsored rows, and no rank for sale.
+
+## How to read the listings
+
+- Licence numbers are reproduced exactly as each company publishes them, class included.
+- A licence number on the site is **not** a verified licence. Each listing states whether the
+  CSLB record has been read; until it has, the status reads "not checked with CSLB".
+- A business with no published number is listed without one. The absence means "none published",
+  never "unlicensed".
+- Interior designers and studio glass artists may not need a CSLB licence at all; contracting
+  work does.
+
+## Key pages
+
+- [San Diego directory](https://craftbuildcreate.com/san-diego/): all listings grouped by trade.
+- [By area](https://craftbuildcreate.com/san-diego/#areas): North County, East County, South Bay, central.
+- [Method](https://craftbuildcreate.com/#method): how a listing is assembled and corrected.
+- [Field notes](https://craftbuildcreate.com/san-diego/#stories): reported pieces and explainers.
+
+## Structured data
+
+- [Dataset (JSON)](https://craftbuildcreate.com/data/san-diego): every listing, licence string,
+  service and URL, with counts and provenance fields.
+- [Sitemap](https://craftbuildcreate.com/sitemap.xml)
+- [RSS feed](https://craftbuildcreate.com/feed.xml)
+
+## Corrections
+
+Any business can have a listing corrected or removed by emailing
+hello@craftbuildcreate.com. Corrections are applied without argument and without a fee.

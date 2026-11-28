@@ -1,0 +1,45 @@
+{
+  "slug": "1502-glassworks",
+  "name": "Pat's 1502 Glassworks",
+  "trade": "glass-maker",
+  "tradeLabel": "Stained glass restoration",
+  "schemaType": "HomeAndConstructionBusiness",
+  "tagline": "Stained glass restoration and custom art glass in Ocean Beach since 1972.",
+  "founded": 1972,
+  "neighborhood": "Ocean Beach",
+  "address": {
+    "city": "San Diego",
+    "state": "CA",
+    "zip": "92107"
+  },
+  "serviceAreas": [
+    "San Diego County",
+    "Ocean Beach"
+  ],
+  "services": [
+    "Stained glass restoration",
+    "Custom stained glass",
+    "Leaded glass repair",
+    "Onsite glass repair",
+    "Glass painting",
+    "Sandblasted glass"
+  ],
+  "phone": "(619) 223-1895",
+  "email": "Pats1502glassworks@gmail.com",
+  "website": "https://www.1502glassworks.com",
+  "featured": false,
+  "about": [
+    "Pat’s 1502 Glassworks has been part of the Ocean Beach business community since 1972, when Pat Warren opened the studio. Carrie Warren has carried the business on since.",
+    "The work is restoration-led: leaded glass repair, onsite fixes, glass painting and sandblasting, plus new decorative and architectural commissions. The studio is a member of the Art Glass Association of Southern California."
+  ],
+  "verification": {
+    "status": "public-record",
+    "checked": "2026-11-27",
+    "notes": [
+      "Business details, address and history taken from 1502glassworks.com.",
+      "No logo file is published on the company site, so this listing uses a text mark.",
+      "Assembled from public information; craftbuildcreate has not inspected this business’s work or insurance."
+    ]
+  },
+  "region": "central"
+}

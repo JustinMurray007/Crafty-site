@@ -1,0 +1,61 @@
+{
+  "slug": "alma-roofing",
+  "name": "Alma Roofing",
+  "trade": "roofing",
+  "tradeLabel": "Roofing & waterproofing",
+  "schemaType": "RoofingContractor",
+  "tagline": "Residential and commercial roofing, repairs, and 24/7 emergency response.",
+  "founded": 2022,
+  "neighborhood": "Pacific Beach",
+  "address": {
+    "street": "4538 Cass St",
+    "city": "San Diego",
+    "state": "CA",
+    "zip": "92109"
+  },
+  "serviceAreas": [
+    "San Diego County",
+    "Pacific Beach"
+  ],
+  "services": [
+    "Roof replacement",
+    "Roof repair",
+    "Emergency roofing",
+    "Gutter installation and repair",
+    "Clay tile and shingle roofing",
+    "Skylight installation"
+  ],
+  "license": {
+    "published": "CSLB C-39 #1115855",
+    "numbers": [
+      "1115855"
+    ],
+    "classes": [
+      "C-39"
+    ],
+    "status": "unchecked",
+    "checked": null,
+    "expires": null,
+    "source": null
+  },
+  "phone": "(619) 551-3331",
+  "email": "info@almaroofingsd.com",
+  "website": "https://www.almaroofingsd.com",
+  "logo": "/logos/alma-roofing.png",
+  "logoAlt": "Alma Roofing logo",
+  "featured": true,
+  "about": [
+    "Alma Roofing is a Pacific Beach roofing contractor working on clay tile, shingle and torch-down flat roofs for homes and small commercial buildings, with a crew on call for leaks and storm damage.",
+    "The company is named after the founder’s daughter — its own about page frames the business around care, integrity and doing the quieter parts of a roof properly."
+  ],
+  "verification": {
+    "status": "public-record",
+    "checked": "2026-11-27",
+    "notes": [
+      "Business details, services and address taken from almaroofingsd.com.",
+      "C-39 license #1115855 as published on every page of the site.",
+      "Assembled from public information; craftbuildcreate has not inspected this business’s work or insurance."
+    ]
+  },
+  "region": "central"
+}

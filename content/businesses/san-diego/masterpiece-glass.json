@@ -1,0 +1,42 @@
+{
+  "slug": "masterpiece-glass",
+  "name": "Masterpiece Glass",
+  "trade": "glass-maker",
+  "tradeLabel": "Leaded & stained glass windows",
+  "schemaType": "HomeAndConstructionBusiness",
+  "tagline": "Custom leaded and stained glass windows, built to order in San Diego.",
+  "neighborhood": "San Diego",
+  "address": {
+    "city": "San Diego",
+    "state": "CA"
+  },
+  "serviceAreas": [
+    "San Diego County"
+  ],
+  "services": [
+    "Custom leaded glass",
+    "Stained glass windows",
+    "Beveled glass panels",
+    "Window restoration",
+    "Low-E leaded glass"
+  ],
+  "phone": "(858) 391-3344",
+  "website": "https://mpglass.com",
+  "logo": "/logos/masterpiece-glass.png",
+  "logoAlt": "Masterpiece Glass logo",
+  "featured": false,
+  "about": [
+    "Masterpiece Glass builds leaded and stained glass windows for San Diego houses, offering custom panels with a beveled border and a range of glass types.",
+    "Its windows can be built as triple-pane units with an optional low-E coating, which is the difference between a period look and a period energy bill."
+  ],
+  "verification": {
+    "status": "public-record",
+    "checked": "2026-11-27",
+    "notes": [
+      "Business details and services taken from mpglass.com.",
+      "The company publishes a phone number but no street address.",
+      "Assembled from public information; craftbuildcreate has not inspected this business’s work or insurance."
+    ]
+  },
+  "region": "central"
+}

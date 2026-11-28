@@ -1,0 +1,59 @@
+{
+  "slug": "rc-roofing",
+  "name": "RC Roofing",
+  "trade": "roofing",
+  "tradeLabel": "Roof installation & replacement",
+  "schemaType": "RoofingContractor",
+  "tagline": "Roof installation, replacement and repair, working out of Clairemont Mesa.",
+  "neighborhood": "Clairemont Mesa",
+  "address": {
+    "street": "8360 Clairemont Mesa Blvd, Suite 105",
+    "city": "San Diego",
+    "state": "CA",
+    "zip": "92111"
+  },
+  "serviceAreas": [
+    "San Diego County",
+    "Clairemont Mesa"
+  ],
+  "services": [
+    "Roof installation",
+    "Roof replacement",
+    "Roof repair",
+    "Residential roofing",
+    "Commercial roofing"
+  ],
+  "license": {
+    "published": "CSLB C-39 #657917",
+    "numbers": [
+      "657917"
+    ],
+    "classes": [
+      "C-39"
+    ],
+    "status": "unchecked",
+    "checked": null,
+    "expires": null,
+    "source": null
+  },
+  "phone": "(858) 274-8920",
+  "email": "rickclark@rcroofinginc.com",
+  "website": "https://rcroofinginc.com",
+  "logo": "/logos/rc-roofing.png",
+  "logoAlt": "RC Roofing logo",
+  "featured": false,
+  "about": [
+    "RC Roofing is a small local roofing company on Clairemont Mesa Boulevard, doing installation, replacement and repair work for homeowners and businesses around the mesa and the rest of the county.",
+    "The office runs weekday hours with a short Saturday window, and its license number is linked straight to the state lookup from the site footer — a small thing that says a lot."
+  ],
+  "verification": {
+    "status": "public-record",
+    "checked": "2026-11-27",
+    "notes": [
+      "Business details, services and address taken from rcroofinginc.com.",
+      "C-39 license #657917 published with a link to the CSLB record.",
+      "Assembled from public information; craftbuildcreate has not inspected this business’s work or insurance."
+    ]
+  },
+  "region": "central"
+}

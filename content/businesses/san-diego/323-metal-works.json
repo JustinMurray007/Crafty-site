@@ -1,0 +1,56 @@
+{
+  "slug": "323-metal-works",
+  "name": "3:23 Metal Works",
+  "trade": "metal-worker",
+  "tradeLabel": "Architectural metalwork",
+  "schemaType": "HomeAndConstructionBusiness",
+  "tagline": "Architectural and structural metalwork — gates, railings and stair systems.",
+  "neighborhood": "Oceanside",
+  "address": {
+    "street": "3230 Production Ave, Suite B",
+    "city": "Oceanside",
+    "state": "CA",
+    "zip": "92058"
+  },
+  "serviceAreas": [
+    "San Diego County",
+    "Oceanside"
+  ],
+  "services": [
+    "Architectural metalwork",
+    "Gates",
+    "Railings",
+    "Stair systems",
+    "Structural fabrication"
+  ],
+  "license": {
+    "published": "CSLB #1103296",
+    "numbers": [
+      "1103296"
+    ],
+    "classes": [],
+    "status": "unchecked",
+    "checked": null,
+    "expires": null,
+    "source": null
+  },
+  "phone": "(442) 320-3237",
+  "website": "https://323metalworks.com",
+  "logo": "/logos/323-metal-works.png",
+  "logoAlt": "3:23 Metal Works logo",
+  "featured": false,
+  "about": [
+    "3:23 Metal Works runs a fabrication shop on Production Avenue in Oceanside, making railings, gates, stair systems and architectural and structural features for homes and commercial projects.",
+    "The team works with architects, designers and homeowners on made-to-detail pieces rather than catalogue parts — the sort of metalwork that has to be drawn before it can be built."
+  ],
+  "verification": {
+    "status": "public-record",
+    "checked": "2026-11-27",
+    "notes": [
+      "Business details, services and address taken from 323metalworks.com.",
+      "License #1103296 as published on the company site.",
+      "Assembled from public information; craftbuildcreate has not inspected this business’s work or insurance."
+    ]
+  },
+  "region": "north"
+}

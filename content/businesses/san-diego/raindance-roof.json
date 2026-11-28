@@ -1,0 +1,64 @@
+{
+  "slug": "raindance-roof",
+  "name": "Raindance Roof Company",
+  "trade": "roofing",
+  "tradeLabel": "Residential & commercial roofing",
+  "schemaType": "RoofingContractor",
+  "tagline": "Family-owned roof repair, replacement and inspections from a La Mesa shop, working the same street since 1997.",
+  "founded": 1997,
+  "neighborhood": "La Mesa",
+  "region": "east",
+  "address": {
+    "street": "8115 Commercial St",
+    "city": "La Mesa",
+    "state": "CA",
+    "zip": "91942"
+  },
+  "serviceAreas": [
+    "San Diego County",
+    "La Mesa",
+    "Carlsbad",
+    "Encinitas",
+    "La Jolla"
+  ],
+  "services": [
+    "Residential roofing",
+    "Commercial roofing",
+    "Roof inspections",
+    "Roof repair",
+    "Roof restoration",
+    "Storm damage",
+    "Gutter installation"
+  ],
+  "license": {
+    "published": "CA Contractor License #694891",
+    "numbers": [
+      "694891"
+    ],
+    "classes": [],
+    "status": "unchecked",
+    "checked": null,
+    "expires": null,
+    "source": null
+  },
+  "phone": "(619) 464-2800",
+  "email": "info@raindanceroof.com",
+  "website": "https://raindanceroof.com",
+  "logo": "/logos/raindance-roof.png",
+  "logoAlt": "Raindance Roof Company logo",
+  "featured": false,
+  "about": [
+    "Raindance has been on Commercial Street in La Mesa since 1997, doing repairs, replacements, inspections and restoration for homeowners and commercial buildings across the county. It publishes separate location pages for Carlsbad, Encinitas, La Mesa and La Jolla, which is a more honest way of stating coverage than a map with no edges.",
+    "The pitch is owner-supervised crews and free inspections — and an explicit line that a repair is what you get when a repair is the right call. That distinction matters: the expensive failure in roofing is a replacement sold on a roof that needed flashing.",
+    "It is an Owens Corning Preferred Contractor, so the material warranty runs through the manufacturer as well as the installer."
+  ],
+  "verification": {
+    "status": "public-record",
+    "checked": "2026-11-28",
+    "notes": [
+      "Business details, services, address and founding year taken from raindanceroof.com.",
+      "License #694891 published on the company's own site without a class, so none is shown here.",
+      "Licence status has not been confirmed with the CSLB record — see the licence note on this listing."
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "dana-logsdon-roofing",
+  "name": "Dana Logsdon Roofing & Solar",
+  "trade": "roofing",
+  "tradeLabel": "Roofing, solar & gutters",
+  "schemaType": "RoofingContractor",
+  "tagline": "Roofing, solar and home hardening out of El Cajon, serving the county since 1994.",
+  "founded": 1994,
+  "neighborhood": "El Cajon",
+  "address": {
+    "street": "1483 N Cuyamaca St",
+    "city": "El Cajon",
+    "state": "CA",
+    "zip": "92020"
+  },
+  "serviceAreas": [
+    "San Diego County",
+    "El Cajon"
+  ],
+  "services": [
+    "Residential roofing",
+    "Commercial roofing",
+    "Roof repairs",
+    "Roof inspections",
+    "Solar installation",
+    "Gutters and skylights"
+  ],
+  "license": {
+    "published": "CSLB #699151",
+    "numbers": [
+      "699151"
+    ],
+    "classes": [],
+    "status": "unchecked",
+    "checked": null,
+    "expires": null,
+    "source": null
+  },
+  "phone": "(619) 853-3678",
+  "email": "dana@roofon.com",
+  "website": "https://roofon.com",
+  "logo": "/logos/dana-logsdon.png",
+  "logoAlt": "Dana Logsdon Roofing and Solar logo",
+  "featured": false,
+  "about": [
+    "Dana Logsdon Roofing & Solar has worked San Diego County roofs since 1994, covering residential and commercial roofing alongside solar, gutters, skylights and wildfire home hardening.",
+    "The company is an Owens Corning Platinum installer and publishes a direct phone number and a named email address rather than a lead form alone."
+  ],
+  "verification": {
+    "status": "public-record",
+    "checked": "2026-11-27",
+    "notes": [
+      "Business details, services and address taken from roofon.com.",
+      "CSLB license #699151 as published on the company site.",
+      "Assembled from public information; craftbuildcreate has not inspected this business’s work or insurance."
+    ]
+  },
+  "region": "east"
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "ck-spaces",
+  "name": "CK Spaces",
+  "trade": "cabinet-makers",
+  "tradeLabel": "Custom cabinetry & millwork",
+  "schemaType": "HomeAndConstructionBusiness",
+  "tagline": "Cabinets, closets and custom woodwork, all built in the shop on Hancock Street.",
+  "neighborhood": "Morena",
+  "address": {
+    "street": "3468 Hancock St",
+    "city": "San Diego",
+    "state": "CA",
+    "zip": "92110"
+  },
+  "serviceAreas": [
+    "San Diego County",
+    "Morena"
+  ],
+  "services": [
+    "Custom cabinetry",
+    "Closets and built-ins",
+    "Architectural millwork",
+    "Custom furniture",
+    "Dovetail drawers and mantles"
+  ],
+  "license": {
+    "published": "CSLB #1100756",
+    "numbers": [
+      "1100756"
+    ],
+    "classes": [],
+    "status": "unchecked",
+    "checked": null,
+    "expires": null,
+    "source": null
+  },
+  "phone": "(619) 489-3355",
+  "email": "info@ckspaces.com",
+  "website": "https://ckspaces.com",
+  "logo": "/logos/ck-spaces.png",
+  "logoAlt": "CK Spaces logo",
+  "featured": true,
+  "about": [
+    "CK Spaces is a family-owned millwork shop working under Cornerstone Cabinets Inc, building cabinetry, closets and furniture for high-end residential and commercial clients. Every piece is fabricated in house on Hancock Street rather than ordered from a catalogue.",
+    "The shop lists built-ins, closets, desks, benches, dovetail drawers, mantles and decorative carving — the kind of work that has to be drawn, machined and finished by the same hands to line up in a room."
+  ],
+  "verification": {
+    "status": "public-record",
+    "checked": "2026-11-27",
+    "notes": [
+      "Business details, services and address taken from ckspaces.com.",
+      "License #1100756 as published on the company site.",
+      "Assembled from public information; craftbuildcreate has not inspected this business’s work or insurance."
+    ]
+  },
+  "region": "central"
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "designs-4-you",
+  "name": "Designs 4 You Remodeling",
+  "trade": "remodeling",
+  "tradeLabel": "Outdoor & interior remodeling",
+  "schemaType": "GeneralContractor",
+  "tagline": "Family-owned outdoor and interior remodeling, thirty-five years in San Diego.",
+  "neighborhood": "Miramar",
+  "address": {
+    "street": "8168 Miramar Rd",
+    "city": "San Diego",
+    "state": "CA",
+    "zip": "92126"
+  },
+  "serviceAreas": [
+    "San Diego County",
+    "Miramar"
+  ],
+  "services": [
+    "Outdoor remodeling",
+    "Kitchen remodeling",
+    "Bathroom remodeling",
+    "Room additions",
+    "Hardscape and pavers"
+  ],
+  "license": {
+    "published": "CSLB B #1061836 · C-27 #1061836",
+    "numbers": [
+      "1061836"
+    ],
+    "classes": [
+      "B",
+      "C-27"
+    ],
+    "status": "unchecked",
+    "checked": null,
+    "expires": null,
+    "source": null
+  },
+  "phone": "(858) 939-9998",
+  "email": "info@designs4yousd.com",
+  "website": "https://www.designs4yousd.com",
+  "logo": "/logos/designs-4-you.png",
+  "logoAlt": "Designs 4 You Remodeling logo",
+  "featured": false,
+  "about": [
+    "Designs 4 You Remodeling is a family-owned and operated contractor on Miramar Road with more than thirty-five years in San Diego remodeling.",
+    "It holds a B general building license and a C-27 landscaping license, and takes on outdoor work, kitchens, baths and additions from the same office."
+  ],
+  "verification": {
+    "status": "public-record",
+    "checked": "2026-11-27",
+    "notes": [
+      "Business details, services and address taken from designs4yousd.com.",
+      "CSLB B/C-27 #1061836 as published on the company site.",
+      "Assembled from public information; craftbuildcreate has not inspected this business’s work or insurance."
+    ]
+  },
+  "region": "central"
+}
